@@ -24,8 +24,8 @@ $(BUILD): tests $(DOCS_BUILD)
 tests: .PHONY
 	python -m pytest
 
-# prior_tests: .PHONY
-# 	python -m unittest -v tests
+prior_tests: .PHONY
+	python -m unittest discover -v tests
 
 # build docs
 $(DOCS_BUILD):
